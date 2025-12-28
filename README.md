@@ -6,7 +6,7 @@
 
 ## 🇧🇷 Sobre mim
 
-Meu nome é **Kauan Henrique**, tenho **19 anos** e sou estudante de **Tecnologia da Informação** pela **FATEC**. Atuo como **Desenvolvedor Full Stack em formação**, com foco na criação de soluções eficientes, organizadas e escaláveis, aplicando boas práticas de desenvolvimento.
+Meu nome é **Kauan Henrique**, tenho **20 anos** e sou estudante de **Tecnologia da Informação** pela **FATEC**. Atuo como **Desenvolvedor Full Stack em formação**, com foco na criação de soluções eficientes, organizadas e escaláveis, aplicando boas práticas de desenvolvimento.
 
 Tenho experiência no desenvolvimento de projetos práticos, automação de processos e resolução de problemas reais por meio da programação. Também possuo experiência ensinando **inglês em nível intermediário**, o que contribuiu para minhas habilidades de comunicação, documentação e trabalho em equipe.
 
